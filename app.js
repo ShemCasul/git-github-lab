@@ -1,1 +1,1 @@
-console.log("Hello from my app.js!");
+console.log("Hello I'm JavaScript!");
